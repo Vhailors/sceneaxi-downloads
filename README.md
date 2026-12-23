@@ -1,12 +1,17 @@
 # SceneAxi downloads
 
-Files of the SceneAxi Engine Desktop application for Linux x86_64. This repository holds no
-source code.
+Files of SceneAxi Engine Desktop, a native scene and game editor for x86-64 Linux. This
+repository holds only the downloads, not the project's source.
 
 The files are on the [releases page](https://github.com/Vhailors/sceneaxi-downloads/releases).
-The [SceneAxi site](https://sceneaxi-umbrella.vercel.app/engine) links to the same files.
+The [SceneAxi site](https://sceneaxi-umbrella.vercel.app/engine) links to the newest
+files, [`native-editor-0.0.0-1bcc7e1`](https://github.com/Vhailors/sceneaxi-downloads/releases/tag/native-editor-0.0.0-1bcc7e1).
+The older `desktop-linux` releases are the earlier Electron application.
 
 ## Check and run
+
+The editor needs glibc 2.34 or newer, such as Ubuntu 24.04 or Linux Mint 22, and a Vulkan
+graphics driver.
 
 Download the AppImage or the Debian package together with `SHA256SUMS` into one folder:
 
@@ -21,9 +26,13 @@ chmod +x SceneAxi-Engine-Desktop-0.0.0-linux-x86_64.AppImage
 sudo apt install ./SceneAxi-Engine-Desktop-0.0.0-linux-amd64.deb
 ```
 
-This is an early build. It is not code-signed and does not update itself.
+This is an early build. It is not code-signed and does not update itself. No screen reader can
+use the editor; the `sceneaxi` command in the Debian package does the same authoring from a
+terminal.
 
 ## Licences
 
 No licence is granted for SceneAxi's own code. The third-party software inside the files
-stays under its own licences, listed in [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
+stays under its own licences. The native editor's packages carry their texts, in
+`usr/share/doc/sceneaxi-desktop`. For the Electron application they are in
+[`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
