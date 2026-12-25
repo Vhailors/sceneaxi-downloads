@@ -32,7 +32,9 @@ terminal.
 
 ## Licences
 
-No licence is granted for SceneAxi's own code. The third-party software inside the files
+The [SceneAxi Game Licence](https://sceneaxi.raijuna.com/licence) covers the native editor.
+You may publish and sell what you make with it, and you may not pass on or sell the editor
+itself. It does not cover the older Electron application. The third-party software inside the files
 stays under its own licences. The native editor's packages carry their texts, in
 `usr/share/doc/sceneaxi-desktop`. For the Electron application they are in
 [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
